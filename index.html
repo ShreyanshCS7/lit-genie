@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LitGenie – Book Recommendation Companion</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h1>📖 LitGenie</h1>
+      <nav>
+        <a href="#genres">Genres</a>
+        <a href="#recommend">Top Picks</a>
+        <a href="#chatbot">Chatbot</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Discover Your Next Favorite Book</h2>
+      <p>Let LitGenie recommend stories that match your mood, taste, or curiosity.</p>
+      <a href="#chatbot"><button>Ask LitGenie</button></a>
+    </div>
+    <div class="hero-image">
+      <img src="https://cdn-icons-png.flaticon.com/512/2232/2232688.png" alt="Books stack"/>
+    </div>
+  </section>
+
+  <section id="genres" class="genres">
+    <h3>Browse by Genre</h3>
+    <div class="genre-grid">
+      <div class="genre-card">📚 Fiction</div>
+      <div class="genre-card">🔍 Mystery</div>
+      <div class="genre-card">🚀 Sci-Fi</div>
+      <div class="genre-card">❤️ Romance</div>
+      <div class="genre-card">🧠 Psychology</div>
+      <div class="genre-card">📘 Biography</div>
+    </div>
+  </section>
+
+  <section id="recommend" class="recommend">
+    <h3>Top Picks This Week</h3>
+    <div class="book-list">
+      <div class="book-card">
+        <img src="https://covers.openlibrary.org/b/id/10579082-L.jpg" alt="Book Cover">
+        <p><strong>The Midnight Library</strong><br/>by Matt Haig</p>
+      </div>
+      <div class="book-card">
+        <img src="https://covers.openlibrary.org/b/id/10427066-L.jpg" alt="Book Cover">
+        <p><strong>Atomic Habits</strong><br/>by James Clear</p>
+      </div>
+      <div class="book-card">
+        <img src="https://covers.openlibrary.org/b/id/10958358-L.jpg" alt="Book Cover">
+        <p><strong>Dune</strong><br/>by Frank Herbert</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="chatbot" class="chatbot-section">
+    <h3>Chat with LitGenie</h3>
+    <p>Not sure what to read? Just ask me below! I'm here to help you pick the perfect book.</p>
+    <div id="watson-chat"></div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 LitGenie. Made with 📚 and ☕</p>
+  </footer>
+
+  <script>
+    window.watsonAssistantChatOptions = {
+      integrationID: "a189d900-ba33-499b-8349-4820f8ee4131", 
+      region: "jp-tok", 
+      serviceInstanceID: "dce833f3-b4cd-451a-8d26-c8372faed109",
+      onLoad: async (instance) => { await instance.render(); }
+    };
+    setTimeout(function(){
+      const t = document.createElement('script');
+       t.src="https://web-chat.global.assistant.watson.appdomain.cloud/versions/" + (window.watsonAssistantChatOptions.clientVersion || 'latest') + "/WatsonAssistantChatEntry.js";
+    document.head.appendChild(t);
+    }, 1000);
+  </script>
+
+</body>
+</html>
