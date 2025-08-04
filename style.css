@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #fffdf7;
+  color: #333;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header {
+  background: #f8f1e9;
+  padding: 1rem 0;
+  border-bottom: 1px solid #ddd;
+}
+
+nav a {
+  margin-left: 2rem;
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+}
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 3rem 2rem;
+  background: #fdfaf6;
+  justify-content: space-between;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero-text button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  background-color: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.hero-text button:hover {
+  background-color: #554fd8;
+}
+
+.hero-image img {
+  max-width: 300px;
+}
+
+.genres {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.genre-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.genre-card {
+  background: #e4e4ff;
+  padding: 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.genre-card:hover {
+  background: #cbcaff;
+  cursor: pointer;
+}
+
+.recommend {
+  padding: 3rem 2rem;
+  background: #fafafa;
+  text-align: center;
+}
+
+.book-list {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.book-card {
+  background: #fff;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 150px;
+  text-align: center;
+}
+
+.book-card img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 0.5rem;
+}
+
+.chatbot-section {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+#watson-chat {
+  width: 100%;
+  max-width: 400px;
+  height: 500px;
+  margin: 2rem auto;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: #f8f1e9;
+  color: #777;
+  font-size: 0.9rem;
+}
